@@ -134,6 +134,7 @@ Checkpoint 3 защищён. Инструкции и код находятся �
 | Участник | Роли |
 | :--- | :--- |
 | [**evgeha52**](https://github.com/evgeha52) | Team Lead · Backend · DevOps · интеграция данных и приложения |
+| [**apathyxdsxd**](https://github.com/apathyxdsxd) | Project Manager · Database Engineer · System Analyst |
 | [**amrrn**](https://github.com/amrrn) | Frontend · Business Analyst · Designer |
 
 ## Процесс разработки
